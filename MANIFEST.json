@@ -1,0 +1,56 @@
+{
+  "full_name": "OpenMW/openmw",
+  "html_url": "https://github.com/OpenMW/openmw",
+  "description": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+  "stars": 6898,
+  "language": "C++",
+  "topics": [
+    "c-plus-plus",
+    "foss",
+    "morrowind",
+    "open-source",
+    "openmw",
+    "rpg-engine",
+    "tes"
+  ],
+  "license_spdx": "GPL-3.0",
+  "license_name": "GNU General Public License v3.0",
+  "default_branch": "master",
+  "downloaded_bytes": 6784702,
+  "archive_bytes": 6784702,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 6784702,
+      "sha256": "a563d34f8e0ba6918c8b314b0590cb4ddda8e05d14bd82d845e8bfb8000ed3bb"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 3885,
+    "unpacked_bytes": 30327685,
+    "detected_engines": [
+      "C/C++ (CMake)",
+      "Python"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "OpenMW-openmw-3ec2d2e/LICENSE",
+      "OpenMW-openmw-3ec2d2e/cmake/COPYING-CMAKE-SCRIPTS",
+      "OpenMW-openmw-3ec2d2e/extern/osg-ffmpeg-videoplayer/License.txt"
+    ],
+    "readme_files": [
+      "OpenMW-openmw-3ec2d2e/README.md",
+      "OpenMW-openmw-3ec2d2e/apps/openmw/mwlua/README.md",
+      "OpenMW-openmw-3ec2d2e/docker/README.md",
+      "OpenMW-openmw-3ec2d2e/docker/generic-linux/readme.md",
+      "OpenMW-openmw-3ec2d2e/docs/README.md",
+      "OpenMW-openmw-3ec2d2e/extern/sol3/README.md",
+      "OpenMW-openmw-3ec2d2e/files/lua_api/README.md",
+      "OpenMW-openmw-3ec2d2e/scripts/data/morrowind_tests/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:43:55Z"
+}
