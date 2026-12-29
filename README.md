@@ -1,10 +1,10 @@
 # Open-Source Games Archive & Testing Catalog
 
-- **Games Archived & Tested**: 5
-- **Total Downloaded**: 406.48 MB
-- **Total Uploaded**: 46.95 MB
-- **Total 5G Data Used**: 453.43 MB (0.443 GB / 40.0 GB)
-- **Last Updated**: 2026-12-29 15:51:06 UTC
+- **Games Archived & Tested**: 8
+- **Total Downloaded**: 829.02 MB
+- **Total Uploaded**: 122.88 MB
+- **Total 5G Data Used**: 951.90 MB (0.930 GB / 40.0 GB)
+- **Last Updated**: 2026-12-29 15:53:26 UTC
 
 | # | Game | Stars | License | Engines | Platforms | Archive MB | Chunks | Branch |
 |---:|---|---:|---|---|---|---:|---:|---|
@@ -13,3 +13,6 @@
 | 3 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4791 | NOASSERTION | C/C++ (CMake) | Desktop/Source | 4.8 | 1 | `game/CorsixTH--CorsixTH` |
 | 4 | [OpenMW/openmw](https://github.com/OpenMW/openmw) | 6898 | GPL-3.0 | C/C++ (CMake), Python | Desktop/Source | 6.5 | 1 | `game/OpenMW--openmw` |
 | 5 | [ioquake/ioq3](https://github.com/ioquake/ioq3) | 2913 | GPL-2.0 | C/C++ (CMake) | Desktop/Source | 7.2 | 1 | `game/ioquake--ioq3` |
+| 6 | [vcmi/vcmi](https://github.com/vcmi/vcmi) | 6139 | GPL-2.0 | Android/Mobile, C/C++ (CMake) | Android, Android/JVM | 18.2 | 1 | `game/vcmi--vcmi` |
+| 7 | [ppy/osu](https://github.com/ppy/osu) | 19765 | MIT | Android/Mobile | Android | 24.1 | 2 | `game/ppy--osu` |
+| 8 | [ZDoom/gzdoom](https://github.com/ZDoom/gzdoom) | 3127 | GPL-3.0 | C/C++ (CMake), Web/JS/Node | Web | 33.6 | 2 | `game/ZDoom--gzdoom` |

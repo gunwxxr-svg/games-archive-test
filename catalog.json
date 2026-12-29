@@ -75,5 +75,53 @@
     "archive_bytes": 7597754,
     "chunk_count": 1,
     "branch": "game/ioquake--ioq3"
+  },
+  {
+    "full_name": "vcmi/vcmi",
+    "html_url": "https://github.com/vcmi/vcmi",
+    "stars": 6139,
+    "license": "GPL-2.0",
+    "engines": [
+      "Android/Mobile",
+      "C/C++ (CMake)"
+    ],
+    "platforms": [
+      "Android",
+      "Android/JVM"
+    ],
+    "archive_bytes": 19133291,
+    "chunk_count": 1,
+    "branch": "game/vcmi--vcmi"
+  },
+  {
+    "full_name": "ppy/osu",
+    "html_url": "https://github.com/ppy/osu",
+    "stars": 19765,
+    "license": "MIT",
+    "engines": [
+      "Android/Mobile"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "archive_bytes": 25225892,
+    "chunk_count": 2,
+    "branch": "game/ppy--osu"
+  },
+  {
+    "full_name": "ZDoom/gzdoom",
+    "html_url": "https://github.com/ZDoom/gzdoom",
+    "stars": 3127,
+    "license": "GPL-3.0",
+    "engines": [
+      "C/C++ (CMake)",
+      "Web/JS/Node"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "archive_bytes": 35248027,
+    "chunk_count": 2,
+    "branch": "game/ZDoom--gzdoom"
   }
 ]
