@@ -1,0 +1,67 @@
+{
+  "full_name": "storm-devs/storm-engine",
+  "html_url": "https://github.com/storm-devs/storm-engine",
+  "description": "Game engine behind Sea Dogs, Pirates of the Caribbean and Age of Pirates games.",
+  "stars": 902,
+  "language": "C++",
+  "topics": [
+    "3d-engine",
+    "3d-game-engine",
+    "cmake",
+    "cpp",
+    "cpp20",
+    "directx",
+    "engine",
+    "game-engine",
+    "pirates",
+    "sea-dogs",
+    "storm-engine",
+    "video-game",
+    "x64"
+  ],
+  "license_spdx": "GPL-3.0",
+  "license_name": "GNU General Public License v3.0",
+  "default_branch": "develop",
+  "downloaded_bytes": 39435668,
+  "archive_bytes": 39435668,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 20971520,
+      "sha256": "afd57f47a4769bdc50937c76bb3244ba7fb7c6acee6d99571921976c5dec032b"
+    },
+    {
+      "name": "part_001.bin",
+      "bytes": 18464148,
+      "sha256": "a4ebd30860e504951ac75771e7246da0081cd1cba2fd121e4210852460bcf952"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 1790,
+    "unpacked_bytes": 100071422,
+    "detected_engines": [
+      "C/C++ (CMake)",
+      "Web/JS/Node"
+    ],
+    "detected_platforms": [
+      "Web"
+    ],
+    "license_files": [
+      "storm-devs-storm-engine-a68f43d/LICENSE.txt"
+    ],
+    "readme_files": [
+      "storm-devs-storm-engine-a68f43d/README.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-an-export/README.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-an-export/README_RUS.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-an-import/README.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-an-import/README_RUS.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-gm-export/README.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-gm-export/README_RUS.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-gm-import/README.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-gm-import/README_RUS.md",
+      "storm-devs-storm-engine-a68f43d/tools/blender-ptc-import/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:50:59Z"
+}
