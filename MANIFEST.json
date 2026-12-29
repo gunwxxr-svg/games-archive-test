@@ -1,0 +1,64 @@
+{
+  "full_name": "Quaint-Studios/Reia",
+  "html_url": "https://github.com/Quaint-Studios/Reia",
+  "description": "RPG game action-adventure MMO built with Godot and Rust.",
+  "stars": 1043,
+  "language": "GDScript",
+  "topics": [
+    "3d",
+    "3d-game",
+    "action-game",
+    "adventure",
+    "crossplatform",
+    "desktop",
+    "fantasy",
+    "game",
+    "godot",
+    "godot4",
+    "mmo",
+    "mmorpg",
+    "mobile-game",
+    "multiplayer",
+    "rpg",
+    "rust",
+    "singleplayer",
+    "story",
+    "video-game"
+  ],
+  "license_spdx": "AGPL-3.0",
+  "license_name": "GNU Affero General Public License v3.0",
+  "default_branch": "master",
+  "downloaded_bytes": 370127,
+  "archive_bytes": 370127,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 370127,
+      "sha256": "d67d3fa52fc4859bcbb9a2745685726713c9fba305c8b44c7e7f2f995277cb4f"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 728,
+    "unpacked_bytes": 1025410,
+    "detected_engines": [
+      "Godot",
+      "Rust"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "Quaint-Studios-Reia-57ebb7d/LICENSE",
+      "Quaint-Studios-Reia-57ebb7d/godot/addons/map_editor/LICENSE",
+      "Quaint-Studios-Reia-57ebb7d/godot/addons/sound_manager/LICENSE",
+      "Quaint-Studios-Reia-57ebb7d/godot/addons/theme_gen/LICENSE.md"
+    ],
+    "readme_files": [
+      "Quaint-Studios-Reia-57ebb7d/README.md",
+      "Quaint-Studios-Reia-57ebb7d/godot/addons/map_editor/README.md",
+      "Quaint-Studios-Reia-57ebb7d/sql/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:50:14Z"
+}
