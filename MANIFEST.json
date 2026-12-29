@@ -1,0 +1,50 @@
+{
+  "full_name": "ppy/osu",
+  "html_url": "https://github.com/ppy/osu",
+  "description": "rhythm is just a *click* away!",
+  "stars": 19765,
+  "language": "C#",
+  "topics": [
+    "beatmap",
+    "catch",
+    "game",
+    "mania",
+    "osu",
+    "rhythm",
+    "taiko"
+  ],
+  "license_spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "master",
+  "downloaded_bytes": 25225892,
+  "archive_bytes": 25225892,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 20971520,
+      "sha256": "74582ddef2cab7b4bebcc8f2f5536d27f5cbd3ba42b085076efda802d833eca2"
+    },
+    {
+      "name": "part_001.bin",
+      "bytes": 4254372,
+      "sha256": "8b093336baf5feb4b06764523a241d1861768008954ccd9092c4ff6bafa57bee"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 5724,
+    "unpacked_bytes": 51350064,
+    "detected_engines": [
+      "Android/Mobile"
+    ],
+    "detected_platforms": [
+      "Android"
+    ],
+    "license_files": [],
+    "readme_files": [
+      "ppy-osu-fbbb469/README.md",
+      "ppy-osu-fbbb469/Templates/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:46:45Z"
+}
