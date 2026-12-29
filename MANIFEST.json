@@ -1,0 +1,52 @@
+{
+  "full_name": "ioquake/ioq3",
+  "html_url": "https://github.com/ioquake/ioq3",
+  "description": "The ioquake3 community effort to continue supporting/developing id's Quake III Arena",
+  "stars": 2913,
+  "language": "C",
+  "topics": [
+    "fps",
+    "fps-engine",
+    "fps-game",
+    "game",
+    "game-development",
+    "game-engine",
+    "game-engine-3d",
+    "game-engine-development",
+    "quake-3",
+    "quake3"
+  ],
+  "license_spdx": "GPL-2.0",
+  "license_name": "GNU General Public License v2.0",
+  "default_branch": "main",
+  "downloaded_bytes": 7597754,
+  "archive_bytes": 7597754,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 7597754,
+      "sha256": "d261e6f2137788192a1eae188a23f8c6ff74accf2a7c97a782beec5c3d89d6ff"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 1048,
+    "unpacked_bytes": 29972731,
+    "detected_engines": [
+      "C/C++ (CMake)"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "ioquake-ioq3-d145e39/COPYING.txt"
+    ],
+    "readme_files": [
+      "ioquake-ioq3-d145e39/README.md",
+      "ioquake-ioq3-d145e39/code/tools/asm/README.Id",
+      "ioquake-ioq3-d145e39/code/tools/lcc/README",
+      "ioquake-ioq3-d145e39/code/tools/lcc/README.id"
+    ]
+  },
+  "archived_at": "2026-12-29T15:46:18Z"
+}
