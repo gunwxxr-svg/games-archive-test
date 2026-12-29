@@ -1,0 +1,55 @@
+{
+  "full_name": "OpenTTD/OpenTTD",
+  "html_url": "https://github.com/OpenTTD/OpenTTD",
+  "description": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
+  "stars": 8643,
+  "language": "C++",
+  "topics": [
+    "game",
+    "isometric",
+    "openttd",
+    "sandbox",
+    "simulation"
+  ],
+  "license_spdx": "NOASSERTION",
+  "license_name": "Other",
+  "default_branch": "master",
+  "downloaded_bytes": 12987193,
+  "archive_bytes": 12987193,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 12987193,
+      "sha256": "630ae226950a64cedd2880bfb264ca688107894a5b10389ff426ac01c9983b14"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 1908,
+    "unpacked_bytes": 55626059,
+    "detected_engines": [
+      "C/C++ (CMake)"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "OpenTTD-OpenTTD-1800419/COPYING.md",
+      "OpenTTD-OpenTTD-1800419/cmake/3rdparty/llvm/LICENSE.txt",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/catch2/LICENSE.txt",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/fmt/LICENSE.rst",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/icu/LICENSE",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/nlohmann/LICENSE.MIT",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/openttd_social_integration_api/LICENSE"
+    ],
+    "readme_files": [
+      "OpenTTD-OpenTTD-1800419/README.md",
+      "OpenTTD-OpenTTD-1800419/bin/scripts/readme.txt",
+      "OpenTTD-OpenTTD-1800419/os/emscripten/README.md",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/README.licensing",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/monocypher/README.md",
+      "OpenTTD-OpenTTD-1800419/src/3rdparty/squirrel/README.OpenTTD"
+    ]
+  },
+  "archived_at": "2026-12-29T15:28:20Z"
+}
