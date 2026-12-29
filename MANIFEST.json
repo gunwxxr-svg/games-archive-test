@@ -1,0 +1,59 @@
+{
+  "full_name": "dkhamsing/open-source-ios-apps",
+  "html_url": "https://github.com/dkhamsing/open-source-ios-apps",
+  "description": ":iphone: Collaborative List of Open-Source iOS Apps",
+  "stars": 54141,
+  "language": null,
+  "topics": [
+    "app",
+    "apple",
+    "apple-tv",
+    "apple-vision-pro",
+    "awesome",
+    "cocoapods",
+    "duo",
+    "example",
+    "flutter",
+    "game",
+    "ios",
+    "ipad",
+    "iphone",
+    "list",
+    "objective-c",
+    "react-native",
+    "swift",
+    "swiftui",
+    "tvos",
+    "watchos"
+  ],
+  "license_spdx": "CC0-1.0",
+  "license_name": "Creative Commons Zero v1.0 Universal",
+  "default_branch": "master",
+  "downloaded_bytes": 490778,
+  "archive_bytes": 490778,
+  "chunk_size_limit_bytes": 47185920,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 490778,
+      "sha256": "b4d451def8fe20120844a38716275a30f2df125d88a7460034444c57356f95bc"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 28,
+    "unpacked_bytes": 2163667,
+    "detected_engines": [
+      "Generic/Custom"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "dkhamsing-open-source-ios-apps-00849e6/LICENSE"
+    ],
+    "readme_files": [
+      "dkhamsing-open-source-ios-apps-00849e6/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:16:35Z"
+}
