@@ -1,0 +1,43 @@
+{
+  "full_name": "gorisanson/pikachu-volleyball",
+  "html_url": "https://github.com/gorisanson/pikachu-volleyball",
+  "description": "Pikachu Volleyball reimplemented in JavaScript by reverse engineering the original game",
+  "stars": 1110,
+  "language": "JavaScript",
+  "topics": [
+    "game",
+    "pikachu-volleyball",
+    "reverse-engineering",
+    "video-game"
+  ],
+  "license_spdx": "UNSPECIFIED",
+  "license_name": null,
+  "default_branch": "main",
+  "downloaded_bytes": 2678384,
+  "archive_bytes": 2678384,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 2678384,
+      "sha256": "141118d581f51798578286b4332b3aeb8eb464b49e05b26ae4c297419bb401bf"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 54,
+    "unpacked_bytes": 3379291,
+    "detected_engines": [
+      "Web/JS/Node"
+    ],
+    "detected_platforms": [
+      "Web",
+      "Web/HTML5"
+    ],
+    "license_files": [],
+    "readme_files": [
+      "gorisanson-pikachu-volleyball-6bc096a/README.ko.md",
+      "gorisanson-pikachu-volleyball-6bc096a/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:50:09Z"
+}
