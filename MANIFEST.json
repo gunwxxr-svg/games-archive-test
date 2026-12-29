@@ -1,0 +1,51 @@
+{
+  "full_name": "bquenin/interpreter",
+  "html_url": "https://github.com/bquenin/interpreter",
+  "description": "This application can translate text captured from any application running on your computer.",
+  "stars": 851,
+  "language": "Python",
+  "topics": [
+    "game",
+    "live",
+    "offline",
+    "on-the-fly",
+    "rpg",
+    "subtitles",
+    "translate",
+    "video-game",
+    "videogame",
+    "vision"
+  ],
+  "license_spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "main",
+  "downloaded_bytes": 4433872,
+  "archive_bytes": 4433872,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 4433872,
+      "sha256": "abc721748553fb30636d82554853b428149ec754ed493f93548ccb94fd6299e2"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 92,
+    "unpacked_bytes": 5351908,
+    "detected_engines": [
+      "Python"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "bquenin-interpreter-a2086e8/LICENSE"
+    ],
+    "readme_files": [
+      "bquenin-interpreter-a2086e8/README.md",
+      "bquenin-interpreter-a2086e8/benchmark/ocr/README.md",
+      "bquenin-interpreter-a2086e8/benchmark/translation/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:51:15Z"
+}
