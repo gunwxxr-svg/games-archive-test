@@ -1,0 +1,50 @@
+{
+  "full_name": "CorsixTH/CorsixTH",
+  "html_url": "https://github.com/CorsixTH/CorsixTH",
+  "description": "Open source clone of Theme Hospital",
+  "stars": 4791,
+  "language": "Lua",
+  "topics": [
+    "game",
+    "opensource",
+    "remake",
+    "strategy-game",
+    "theme-hospital"
+  ],
+  "license_spdx": "NOASSERTION",
+  "license_name": "Other",
+  "default_branch": "master",
+  "downloaded_bytes": 5023555,
+  "archive_bytes": 5023555,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 5023555,
+      "sha256": "2dc88806f6a80bee1ff9b29af5dbb2d6bce9f05211d31f64aa4945f21eac3a5d"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 694,
+    "unpacked_bytes": 15174482,
+    "detected_engines": [
+      "C/C++ (CMake)"
+    ],
+    "detected_platforms": [
+      "Desktop/Source"
+    ],
+    "license_files": [
+      "CorsixTH-CorsixTH-ba1250a/LICENSE.txt"
+    ],
+    "readme_files": [
+      "CorsixTH-CorsixTH-ba1250a/README.md",
+      "CorsixTH-CorsixTH-ba1250a/README.txt",
+      "CorsixTH-CorsixTH-ba1250a/CorsixTH/Bitmap/readme.md",
+      "CorsixTH-CorsixTH-ba1250a/CorsixTH/Bitmap/icons/readme.md",
+      "CorsixTH-CorsixTH-ba1250a/CorsixTH/Luatest/README.txt",
+      "CorsixTH-CorsixTH-ba1250a/LevelEdit/README.txt",
+      "CorsixTH-CorsixTH-ba1250a/WindowsInstaller/readme.txt"
+    ]
+  },
+  "archived_at": "2026-12-29T15:40:20Z"
+}
