@@ -1,0 +1,62 @@
+{
+  "full_name": "ZDoom/gzdoom",
+  "html_url": "https://github.com/ZDoom/gzdoom",
+  "description": "GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities",
+  "stars": 3127,
+  "language": "C++",
+  "topics": [],
+  "license_spdx": "GPL-3.0",
+  "license_name": "GNU General Public License v3.0",
+  "default_branch": "master",
+  "downloaded_bytes": 35248027,
+  "archive_bytes": 35248027,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 20971520,
+      "sha256": "dbad8528d95455055e2f3ff4ed9a71c3437cc667bd8ce5ea329a4bfaf01d8ff6"
+    },
+    {
+      "name": "part_001.bin",
+      "bytes": 14276507,
+      "sha256": "593568400c17091a47cdf2ce6bd306d5c2bddca8479e99fd4790e2d81b6c943c"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 7917,
+    "unpacked_bytes": 107004846,
+    "detected_engines": [
+      "C/C++ (CMake)",
+      "Web/JS/Node"
+    ],
+    "detected_platforms": [
+      "Web"
+    ],
+    "license_files": [
+      "ZDoom-gzdoom-c26ce2e/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/esfmu/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/nuked/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/opal/LICENSE.txt",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/opal/old/LICENSE.txt",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/ymf262_lle/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/game-music-emu/license.txt",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/game-music-emu/gme/ext/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/opnmidi/chips/np2/LICENSE",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/opnmidi/chips/pmdwin/LICENSE"
+    ],
+    "readme_files": [
+      "ZDoom-gzdoom-c26ce2e/README.md",
+      "ZDoom-gzdoom-c26ce2e/docs/licenses/README.TXT",
+      "ZDoom-gzdoom-c26ce2e/fm_banks/readme.txt",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/README.md",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/esfmu/README.md",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/opal/old/README.old",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/ymf262_lle/Readme.md",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/adlmidi/chips/ymfm/README.md",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/dumb/readme.txt",
+      "ZDoom-gzdoom-c26ce2e/libraries/ZMusic/thirdparty/dumb/cmake/readme.txt"
+    ]
+  },
+  "archived_at": "2026-12-29T15:47:04Z"
+}
