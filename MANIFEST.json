@@ -1,0 +1,57 @@
+{
+  "full_name": "pixijs/pixijs",
+  "html_url": "https://github.com/pixijs/pixijs",
+  "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
+  "stars": 49401,
+  "language": "TypeScript",
+  "topics": [
+    "canvas",
+    "canvas2d",
+    "data-visualization",
+    "game",
+    "game-engine",
+    "glsl",
+    "javascript",
+    "pixi",
+    "pixijs",
+    "renderer",
+    "rendering",
+    "rendering-2d-graphics",
+    "rendering-engine",
+    "webgl",
+    "webgpu"
+  ],
+  "license_spdx": "MIT",
+  "license_name": "MIT License",
+  "default_branch": "dev",
+  "downloaded_bytes": 29313552,
+  "archive_bytes": 29313552,
+  "chunk_size_limit_bytes": 47185920,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 29313552,
+      "sha256": "03566d2e46d309d17f82915e09a1ff4617c9d2782bce7acd78e9300b4fbcf452"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 3940,
+    "unpacked_bytes": 45394266,
+    "detected_engines": [
+      "Web/JS/Node"
+    ],
+    "detected_platforms": [
+      "Web",
+      "Web/HTML5"
+    ],
+    "license_files": [
+      "pixijs-pixijs-faa85b9/LICENSE"
+    ],
+    "readme_files": [
+      "pixijs-pixijs-faa85b9/README.md",
+      "pixijs-pixijs-faa85b9/playground/README.md",
+      "pixijs-pixijs-faa85b9/scripts/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:18:31Z"
+}
