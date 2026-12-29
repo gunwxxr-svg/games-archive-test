@@ -1,0 +1,61 @@
+{
+  "full_name": "MovingBlocks/Terasology",
+  "html_url": "https://github.com/MovingBlocks/Terasology",
+  "description": "Terasology - open source voxel world",
+  "stars": 3923,
+  "language": "Java",
+  "topics": [
+    "game",
+    "game-development",
+    "game-engine",
+    "game-engine-3d",
+    "gamedev",
+    "hacktoberfest",
+    "java",
+    "sandbox",
+    "voxel"
+  ],
+  "license_spdx": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "default_branch": "develop",
+  "downloaded_bytes": 26528126,
+  "archive_bytes": 26528126,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 20971520,
+      "sha256": "737fb876e4d5ca21e8884db5ca32ae51ff4636cd6631bf00336aee8e0490393c"
+    },
+    {
+      "name": "part_001.bin",
+      "bytes": 5556606,
+      "sha256": "b2082a0b28dbb3ea2864bfe99bc1c824458c6dfcbe7bf46e4096e19e5f3c2b2b"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 3004,
+    "unpacked_bytes": 51463169,
+    "detected_engines": [
+      "Generic/Custom"
+    ],
+    "detected_platforms": [
+      "Android/JVM",
+      "Web/HTML5"
+    ],
+    "license_files": [
+      "MovingBlocks-Terasology-75fbe9e/LICENSE",
+      "MovingBlocks-Terasology-75fbe9e/LICENSE_ARTWORK",
+      "MovingBlocks-Terasology-75fbe9e/engine/src/main/resources/org/terasology/engine/assets/textures/ui/icons/editor/LICENSE_NOTES",
+      "MovingBlocks-Terasology-75fbe9e/engine/src/main/resources/org/terasology/engine/assets/textures/ui/treeView/LICENSE_NOTES"
+    ],
+    "readme_files": [
+      "MovingBlocks-Terasology-75fbe9e/README.md",
+      "MovingBlocks-Terasology-75fbe9e/facades/PC/README.md",
+      "MovingBlocks-Terasology-75fbe9e/subsystems/README.MD",
+      "MovingBlocks-Terasology-75fbe9e/subsystems/DiscordRPC/README.MD",
+      "MovingBlocks-Terasology-75fbe9e/subsystems/TypeHandlerLibrary/README.MD"
+    ]
+  },
+  "archived_at": "2026-12-29T15:48:34Z"
+}
