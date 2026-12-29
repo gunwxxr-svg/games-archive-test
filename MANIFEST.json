@@ -1,0 +1,68 @@
+{
+  "full_name": "PCSX2/pcsx2",
+  "html_url": "https://github.com/PCSX2/pcsx2",
+  "description": "PCSX2 - The Playstation 2 Emulator",
+  "stars": 16340,
+  "language": "C++",
+  "topics": [
+    "cpp",
+    "emulation",
+    "emulator",
+    "pcsx2",
+    "ps2"
+  ],
+  "license_spdx": "GPL-3.0",
+  "license_name": "GNU General Public License v3.0",
+  "default_branch": "master",
+  "downloaded_bytes": 23040545,
+  "archive_bytes": 23040545,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 20971520,
+      "sha256": "ef4e643610c1edd1f3858ede981c8ca356ca1dae966ac4df351ea0032102a026"
+    },
+    {
+      "name": "part_001.bin",
+      "bytes": 2069025,
+      "sha256": "cdaf2fd49fffa9f3e92279ad5a2002ef0e2820671d9c580fb6c9f5780e121d88"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 2811,
+    "unpacked_bytes": 129237507,
+    "detected_engines": [
+      "C/C++ (CMake)",
+      "Web/JS/Node"
+    ],
+    "detected_platforms": [
+      "Web"
+    ],
+    "license_files": [
+      "PCSX2-pcsx2-1ea747f/COPYING.GPLv3",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cpuinfo/LICENSE",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cpuinfo/deps/clog/LICENSE",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cubeb/LICENSE",
+      "PCSX2-pcsx2-1ea747f/3rdparty/d3d12memalloc/LICENSE.txt",
+      "PCSX2-pcsx2-1ea747f/3rdparty/discord-rpc/LICENSE",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fast_float/LICENSE-APACHE",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fast_float/LICENSE-BOOST",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fast_float/LICENSE-MIT",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fmt/LICENSE"
+    ],
+    "readme_files": [
+      "PCSX2-pcsx2-1ea747f/README.md",
+      "PCSX2-pcsx2-1ea747f/.github/workflows/architecture/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/ccc/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cpuinfo/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cpuinfo/deps/clog/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/cubeb/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/d3d12memalloc/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/demangler/README",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fast_float/README.md",
+      "PCSX2-pcsx2-1ea747f/3rdparty/fmt/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:47:43Z"
+}
