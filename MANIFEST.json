@@ -1,0 +1,56 @@
+{
+  "full_name": "vcmi/vcmi",
+  "html_url": "https://github.com/vcmi/vcmi",
+  "description": "Open-source engine for Heroes of Might and Magic III",
+  "stars": 6139,
+  "language": "C++",
+  "topics": [
+    "android",
+    "c-plus-plus",
+    "cmake",
+    "cpp",
+    "game",
+    "ios",
+    "linux",
+    "macos",
+    "sdl2",
+    "sdl3",
+    "windows"
+  ],
+  "license_spdx": "GPL-2.0",
+  "license_name": "GNU General Public License v2.0",
+  "default_branch": "develop",
+  "downloaded_bytes": 19133291,
+  "archive_bytes": 19133291,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 19133291,
+      "sha256": "64313962890ce47d15d65f894023d2d1db99f33fe2fe86a5c77ea1d981722fb6"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 3925,
+    "unpacked_bytes": 51176796,
+    "detected_engines": [
+      "Android/Mobile",
+      "C/C++ (CMake)"
+    ],
+    "detected_platforms": [
+      "Android",
+      "Android/JVM"
+    ],
+    "license_files": [
+      "vcmi-vcmi-04523e6/license.txt",
+      "vcmi-vcmi-04523e6/client/filters/xBRZ/License.txt"
+    ],
+    "readme_files": [
+      "vcmi-vcmi-04523e6/AI/MMAI/README.md",
+      "vcmi-vcmi-04523e6/docs/Readme.md",
+      "vcmi-vcmi-04523e6/docs/maintainers/scripts/README.md",
+      "vcmi-vcmi-04523e6/docs/modders/Readme.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:45:47Z"
+}
