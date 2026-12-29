@@ -1,0 +1,60 @@
+{
+  "full_name": "libgdx/libgdx",
+  "html_url": "https://github.com/libgdx/libgdx",
+  "description": "Desktop/Android/HTML5/iOS Java game development framework",
+  "stars": 25701,
+  "language": "Java",
+  "topics": [
+    "2d",
+    "3d",
+    "android",
+    "cross-platform",
+    "framework",
+    "game",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "html5",
+    "ios",
+    "java",
+    "libgdx",
+    "linux",
+    "macosx",
+    "windows"
+  ],
+  "license_spdx": "Apache-2.0",
+  "license_name": "Apache License 2.0",
+  "default_branch": "master",
+  "downloaded_bytes": 36913492,
+  "archive_bytes": 36913492,
+  "chunk_size_limit_bytes": 47185920,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 36913492,
+      "sha256": "60478e3fccb13fac365af2071e15cd3a7dbe86ef7968bc8b7f3ea1143645fd37"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 3860,
+    "unpacked_bytes": 72379383,
+    "detected_engines": [
+      "Android/Mobile",
+      "C/C++ (CMake)"
+    ],
+    "detected_platforms": [
+      "Android",
+      "Android/JVM",
+      "Web/HTML5"
+    ],
+    "license_files": [
+      "libgdx-libgdx-9553e8f/LICENSE"
+    ],
+    "readme_files": [
+      "libgdx-libgdx-9553e8f/README.md",
+      "libgdx-libgdx-9553e8f/extensions/gdx-freetype/README.md",
+      "libgdx-libgdx-9553e8f/gdx/test/fixtures/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:23:28Z"
+}
