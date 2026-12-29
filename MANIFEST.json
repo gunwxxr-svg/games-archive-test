@@ -1,0 +1,66 @@
+{
+  "full_name": "luanti-org/luanti",
+  "html_url": "https://github.com/luanti-org/luanti",
+  "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+  "stars": 14028,
+  "language": "C++",
+  "topics": [
+    "c-plus-plus",
+    "cpp17",
+    "game-engine",
+    "lua",
+    "luanti",
+    "minetest",
+    "voxel",
+    "voxel-engine"
+  ],
+  "license_spdx": "NOASSERTION",
+  "license_name": "Other",
+  "default_branch": "master",
+  "downloaded_bytes": 16010727,
+  "archive_bytes": 16010727,
+  "chunk_size_limit_bytes": 20971520,
+  "chunks": [
+    {
+      "name": "part_000.bin",
+      "bytes": 16010727,
+      "sha256": "5d70ef290b44bc907db67ae1e1ed79bc5a0cbbfa74887a3348e91e7e84562079"
+    }
+  ],
+  "test_inspection": {
+    "file_count": 2436,
+    "unpacked_bytes": 45104591,
+    "detected_engines": [
+      "Android/Mobile",
+      "C/C++ (CMake)",
+      "Python"
+    ],
+    "detected_platforms": [
+      "Android",
+      "Android/JVM"
+    ],
+    "license_files": [
+      "luanti-org-luanti-81b84b8/COPYING.LESSER",
+      "luanti-org-luanti-81b84b8/LICENSE.txt",
+      "luanti-org-luanti-81b84b8/games/devtest/LICENSE.txt",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/gltf/LICENSE.md",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testentities/models/LICENSE.txt",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testformspec/LICENSE.txt",
+      "luanti-org-luanti-81b84b8/irr/LICENSE",
+      "luanti-org-luanti-81b84b8/lib/lstrpack/LICENSE.txt"
+    ],
+    "readme_files": [
+      "luanti-org-luanti-81b84b8/README.md",
+      "luanti-org-luanti-81b84b8/doc/README.md",
+      "luanti-org-luanti-81b84b8/doc/compiling/README.md",
+      "luanti-org-luanti-81b84b8/doc/developing/README.md",
+      "luanti-org-luanti-81b84b8/doc/mkdocs/README.md",
+      "luanti-org-luanti-81b84b8/games/devtest/README.md",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testabms/README.md",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testnodes/README.md",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testpathfinder/README.md",
+      "luanti-org-luanti-81b84b8/games/devtest/mods/testtools/README.md"
+    ]
+  },
+  "archived_at": "2026-12-29T15:28:22Z"
+}
